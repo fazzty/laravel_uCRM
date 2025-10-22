@@ -32,7 +32,10 @@ const showingNavigationDropdown = ref(false);
                                 <NavLink :href="route('dashboard')" :active="route().current('dashboard')">
                                     Dashboard
                                 </NavLink>
-                                 <NavLink :href="route('items.index')" :active="route().current('items.index')">
+                                <NavLink :href="route('purchases.create')" :active="route().current('purchases.create')">
+                                    購入画面
+                                </NavLink>
+                                <NavLink :href="route('items.index')" :active="route().current('items.index')">
                                     商品管理
                                 </NavLink>
                                 <NavLink :href="route('customers.index')" :active="route().current('customers.index')">
@@ -121,12 +124,15 @@ const showingNavigationDropdown = ref(false);
                         <ResponsiveNavLink :href="route('dashboard')" :active="route().current('dashboard')">
                             Dashboard
                         </ResponsiveNavLink>
+                        <NavLink :href="route('purchases.create')" :active="route().current('purchases.create')">
+                            購入画面
+                        </NavLink>
                         <ResponsiveNavLink :href="route('items.index')" :active="route().current('items.index')">
                             商品管理
                         </ResponsiveNavLink>
-                        <ResponsiveNavLink :href="route('customers.index')" :active="route().current('customers.index')">
+                        <NavLink :href="route('customers.index')" :active="route().current('customers.index')">
                             顧客管理
-                        </ResponsiveNavLink>
+                        </NavLink>     
                     </div>
 
                     <!-- Responsive Settings Options -->

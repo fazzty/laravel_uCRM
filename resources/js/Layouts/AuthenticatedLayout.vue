@@ -44,6 +44,9 @@ const showingNavigationDropdown = ref(false);
                                 <NavLink :href="route('customers.index')" :active="route().current('customers.index')">
                                     顧客管理
                                 </NavLink>
+                                <NavLink :href="route('analysis')" :active="route().current('analysis')">
+                                    データ分析
+                                </NavLink>
                             </div>
                         </div>
 
@@ -138,7 +141,10 @@ const showingNavigationDropdown = ref(false);
                         </ResponsiveNavLink>
                         <NavLink :href="route('customers.index')" :active="route().current('customers.index')">
                             顧客管理
-                        </NavLink>     
+                        </NavLink>
+                        <NavLink :href="route('analysis')" :active="route().current('analysis')">
+                            データ分析
+                        </NavLink>   
                     </div>
 
                     <!-- Responsive Settings Options -->
